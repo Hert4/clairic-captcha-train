@@ -1,0 +1,7 @@
+__pycache__/
+*.jsonl
+syn/
+lora*/
+clairic-flash*/
+*.safetensors
+*.log
