@@ -1,6 +1,6 @@
 # clairic-captcha-train
 
-LoRA fine-tuning of [clairic-flash](https://huggingface.co/Cloudflare/clairic-flash) to read text and arithmetic CAPTCHAs. This is the recipe behind [beyoru/clairic-flash-captcha](https://huggingface.co/beyoru/clairic-flash-captcha).
+LoRA fine-tuning of [clairic-flash](https://huggingface.co/Cloudflare/clairic-flash) to read text and arithmetic CAPTCHAs. This is the recipe behind [PNPM244/clairic-flash-captcha](https://huggingface.co/PNPM244/clairic-flash-captcha).
 
 No images or weights are included. Use it only on systems you are authorized to automate.
 
@@ -46,3 +46,7 @@ The demo set was also used to choose between runs, so its score is optimistic.
 - Drop empty labels. 99 of them were enough to make an earlier run return empty answers.
 - Without synthetic arithmetic, the model forgot how to solve math CAPTCHAs.
 - The result is a CAPTCHA-only model. General extraction got worse: 62.5% to 60.8% on our internal test.
+
+## License
+
+Apache-2.0.
